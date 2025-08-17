@@ -1,0 +1,44 @@
+{
+    "begin": [
+        "Tươi rói, khô khan, bề mặt bóng loáng, dính nhẹ, mùi thịt tự nhiên, không rỉ nước, chắc nịch, đàn hồi cao, đỏ tươi.",
+        "Tươi mới, khô thoáng, bề mặt láng, dính tay, thơm thịt, không ẩm ướt, săn chắc, độ đàn hồi tốt, đỏ thẫm.",
+        "Tươi tắn, khô ráo, bóng mịn, dẻo dai, mùi thịt nhẹ, không chảy nước, thịt chắc, đàn hồi tốt, đỏ hồng.",
+        "Tươi ngon, hơi khô, bề mặt bóng, dính nhẹ, mùi thịt tự nhiên, khô ráo nước, dai dai, độ đàn hồi cao, đỏ rực.",
+        "Tươi sống, khô sạch, bề mặt láng, dính tay, thơm thịt, không ướt, mềm mại, đàn hồi tốt, đỏ au."
+    ],
+    "hour_1": [
+        "Tươi vừa, khô hơn, bề mặt láng nhưng khô, dính giảm, mùi thịt nhẹ, không rỉ nước, chắc vừa, đàn hồi trung bình, đỏ sậm nhẹ.",
+        "Tươi còn, khô thoáng hơn, bề mặt khô dần, dính nhẹ, thơm thịt giảm, không chảy nước, săn chắc nhẹ, đàn hồi còn tốt, đỏ nhạt dần.",
+        "Tươi tạm ổn, khô khan nhẹ, bề mặt láng khô, dính giảm, mùi thịt ổn, không ẩm, dai giảm, đàn hồi trung bình, đỏ au giảm.",
+        "Tươi nhẹ, khô rõ rệt, bề mặt khô thoáng, dính giảm nhẹ, mùi thịt tự nhiên, không rỉ nước, mềm dần, đàn hồi kém, đỏ sậm.",
+        "Tươi chấp nhận được, khô hơn, bề mặt láng nhưng khô, dính tay nhẹ, thơm thịt giảm, không ướt, chắc vừa, đàn hồi tốt, đỏ hồng nhạt."
+    ],
+    "hour_2,3": [
+        "Bề mặt hơi khô, tươi còn lại, khô thoáng, bề mặt láng khô, dính vừa, mùi thịt ổn, không rỉ nước, chắc ổn, đỏ sậm.",
+        "Tươi bình thường, khô dần, bề mặt bóng nhưng khô, dính tay, thơm thịt nhẹ, không chảy nước, săn chắc giảm, đàn hồi còn, đỏ thẫm hơn.",
+        "Thịt khô đáng kể, tươi không thay đổi, khô khan, bề mặt láng khô, dính nhẹ, mùi thịt tự nhiên, dai tạm, đỏ sậm.",
+        "Bề mặt khô nhẹ, tươi ổn định, khô thoáng hơn, bề mặt láng, dính giảm, thơm thịt giảm, không ướt, chắc vừa, đỏ tối nhẹ.",
+        "Tươi tạm, khô ráo, bề mặt khô dần, dính tay nhẹ, mùi thịt ổn, không rỉ nước, mềm nhẹ, đàn hồi trung bình, đỏ au dần."
+    ],
+    "hour_4,5,6": [
+        "Bề mặt khô nhớt, chảy nước nhẹ, sờ nhớt nhẹ, mùi tanh ban đầu, sớ thịt sẫm hơn, mềm hơn, đỏ nâu.",
+        "Thịt tối màu, hơi khô, dấu hiệu chảy nước, sờ dính nhẹ, mùi tanh nhẹ, sớ thịt sẫm, mềm nhũn, đỏ sậm tối.",
+        "Bề mặt khô dần, rỉ nước, sờ nhớt, hôi nhẹ ngửi, sớ thịt chuyển màu sẫm, mềm hơn, đỏ xám.",
+        "Thịt mềm dần, bề mặt khô ẩm, chảy dịch nhẹ, sờ dính, mùi tanh nhẹ, sớ thịt tối hơn, đỏ thẫm tối.",
+        "Bề mặt khô nhớt, chảy nước, sờ hơi nhớt, hôi ban đầu, sớ thịt sẫm hơn, mềm lỏng, đỏ nâu tối."
+    ],
+    "hour_7,8,9": [
+        "Bề mặt khô chảy nước nhiều, sờ nhớt mạnh, mùi hôi, sớ thịt sẫm tối, mềm nhũn, đỏ sậm đen.",
+        "Bề mặt khô thoáng ẩm, chảy dịch nặng, sờ dính nhớt, mùi hôi khó chịu, sớ thịt tối, mềm lỏng, nâu đen.",
+        "Thịt hư hỏng, bề mặt khô nhớt, chảy nước vàng, sờ nhớt rích, mùi thối nhẹ, sớ thịt sẫm đen, mềm nhũn, đỏ xám nặng.",
+        "Bề mặt khô ẩm dịch, chảy nước nhiều, sờ dính, mùi hôi ngửi thấy, sớ thịt sẫm hơn, mất đàn hồi, nâu xám.",
+        "Thịt phân hủy, bề mặt khô nhớt, rỉ nước nặng, sờ nhớt, mùi hôi nồng, sớ thịt đen, mềm lỏng lẻo, đỏ máu nâu."
+    ],
+    "end": [
+        "Bề mặt khô chảy nước vàng, sờ nhớt rích, mùi hôi nặng, sớ thịt sẫm đen, mềm nhũn, mỡ vàng, ruồi bu.",
+        "Bề mặt khô ẩm dịch, chảy nước nhiều, sờ dính nhớt, mùi thối nồng, sớ thịt đen tối, mềm lỏng, mỡ vàng.",
+        "Thịt thối rữa, bề mặt khô nhớt, rỉ nước vàng, sờ nhớt nặng, mùi hôi bốc, sớ thịt sẫm đen, mềm nhũn, ruồi bâu.",
+        "Bề mặt khô chảy dịch, sờ dính rích, mùi hôi gắt, sớ thịt đen sẫm, mềm lỏng lẻo, mỡ chuyển vàng, ruồi bu.",
+        "Thịt hỏng hoàn toàn, bề mặt khô nhớt, chảy nước vàng, sờ nhớt, mùi thối nặng, sớ thịt đen, mềm nhũn, ruồi bâu."
+    ]
+}
